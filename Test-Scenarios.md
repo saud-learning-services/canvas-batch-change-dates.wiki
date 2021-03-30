@@ -1,6 +1,4 @@
-# Tests of Canvas Batch Change Dates
-
-## 2021-03-30
+# 2021-03-30
 Scenario: in course settings now a participation option "Course" (where you set dates) or "Term" (where dates are based on the term dates). When courses are created they are automatically set to the "Term" date. Need to make sure that batch-change-dates works with this new setting option.
 
 Conclusion: canvas-batch-change-dates works changing course dates to new dates or changing a term to course dates. 
