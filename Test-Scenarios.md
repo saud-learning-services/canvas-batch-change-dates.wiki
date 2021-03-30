@@ -7,16 +7,20 @@ Conclusion: canvas-batch-change-dates works changing course dates to new dates o
 
 ### Testing Steps and Results
 - using canvas-universal-env
-Course: 10456 (Alison Myers Sandbox)
+- Course: 10456 (Alison Myers Sandbox)
 
 1. Started as course dates
+
 ![](https://github.com/saud-learning-services/canvas-batch-change-dates/blob/main/imgs/test1_2021-03-30/1-original-course-date-settings.png)
 
 2. Set new dates in start_end_courses - worked as expected
+
 ![](https://github.com/saud-learning-services/canvas-batch-change-dates/blob/main/imgs/test1_2021-03-30/2-first-settings-changed-to.png)
 
 3. In Canvas set to "term" 
+
 ![](https://github.com/saud-learning-services/canvas-batch-change-dates/blob/main/imgs/test1_2021-03-30/3-set-to-term.png)
 
 4. Try to change end date from script - worked as expected
+
 ![](https://github.com/saud-learning-services/canvas-batch-change-dates/blob/main/imgs/test1_2021-03-30/4-set-to-course-from-term.png)
